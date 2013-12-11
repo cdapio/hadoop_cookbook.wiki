@@ -1,0 +1,1 @@
+Welcome to the hadoop_cookbook wiki!
